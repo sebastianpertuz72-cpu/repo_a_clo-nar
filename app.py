@@ -7,3 +7,4 @@ def sumar():
     b = input("Introduce un numero")
     return a/b
  
+sumar()
