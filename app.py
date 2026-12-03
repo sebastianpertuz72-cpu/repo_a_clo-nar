@@ -1,0 +1,2 @@
+print("Inicio del programa")
+
